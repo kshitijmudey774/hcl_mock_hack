@@ -1,0 +1,17 @@
+version: 2
+
+models:
+  - name: stg_canteen_sales
+    columns:
+
+      - name: order_date
+        tests:
+          - not_null
+
+      - name: product_name
+        tests:
+          - not_null
+
+      - name: total_amount
+        tests:
+          - not_null

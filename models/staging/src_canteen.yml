@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: canteen_raw
+    database: RAW
+    schema: CANTEEN
+    tables:
+      - name: CANTEEN_SALES
